@@ -186,6 +186,41 @@ details[open] summary::after{transform:rotate(45deg)}
 .full img{border-radius:10px;margin:8px 0}
 .full .grid{display:none}
 
+/* audit, shown in full */
+.result.wide{grid-template-columns:minmax(0,1fr) 280px}
+@media (max-width:980px){.result.wide{grid-template-columns:1fr}.result.wide .downloads{order:-1}}
+.audit .blk{margin:0 0 44px}
+.audit .blk:last-child{margin-bottom:0}
+.audit h3{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 14px}
+.acards{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.acard{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 20px 22px}
+.acard i{font:400 30px/1 var(--serif);font-style:normal;color:var(--accent);display:block;margin-bottom:10px}
+.acard b{display:block;font-weight:600;font-size:16px;margin-bottom:6px}
+.acard p{margin:0;font-size:15px;color:var(--ink-2)}
+.acard.chg i{color:#b4532a}
+.category{font:400 clamp(22px,2.4vw,28px)/1.35 var(--serif);margin:0;padding-left:20px;border-left:2px solid var(--accent)}
+table.acc{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+table.acc th{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:12px 16px;background:var(--paper-2)}
+table.acc td{padding:14px 16px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-2)}
+table.acc td:first-child{font-weight:600;color:var(--ink);white-space:nowrap}
+.tiers{display:grid;gap:0;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.tier{display:grid;grid-template-columns:130px 1fr;gap:16px;padding:14px 18px;border-top:1px solid var(--line);font-size:15px;color:var(--ink-2)}
+.tier:first-child{border-top:0}
+.tier b{font:400 22px/1.2 var(--serif);color:var(--ink);font-weight:400}
+.tnote{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.aside-note{font-size:13px;color:var(--muted);margin:12px 0 0;line-height:1.5}
+@media (max-width:640px){
+  .acards{grid-template-columns:1fr}
+  table.acc thead{display:none}
+  table.acc,table.acc tbody,table.acc tr,table.acc td{display:block;width:100%}
+  table.acc tr{border-top:1px solid var(--line);padding:12px 16px}
+  table.acc tr:first-child{border-top:0}
+  table.acc td{border:0;padding:3px 0}
+  table.acc td:nth-child(2)::before{content:"What they do well: ";font-weight:600;color:var(--ink)}
+  table.acc td:nth-child(3)::before{content:"Idea for Vita: ";font-weight:600;color:var(--accent)}
+  .tier{grid-template-columns:1fr;gap:2px}
+}
+
 footer{padding:56px 0 72px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
 footer b{font:400 22px/1 var(--serif);color:var(--ink);font-weight:400}
@@ -271,43 +306,14 @@ footer b{font:400 22px/1 var(--serif);color:var(--ink);font-weight:400}
     <div><p class="num">Part 01</p><h2>Audit and competitor scan</h2></div>
     <div class="ask"><b>The ask</b><p>One page. What works on her Instagram and what to change first, naming posts. 3 to 5 accounts to learn from, each with one idea to adapt. 2 to 3 content pillars or a series. The numbers to watch each week.</p></div>
   </div>
-  <div class="result">
-    <div>
-      <p class="label">What we found</p>
-      <ul class="points">
-        <li><b>Working:</b> the Oct 3 "Accelerators" reel. A contrarian hook naming YC and a16z drew 70,062 plays, about 20x her usual, and 756 comments.</li>
-        <li><b>Working:</b> her editorial carousels. "How to research VCs" is her best, with 122 comments.</li>
-        <li><b>Change first:</b> lead with the claim. Weak openers like "I'm sharing the tips..." drew 0.5x to 0.7x her usual plays.</li>
-        <li><b>Change first:</b> bring her LinkedIn AI-in-fashion hit (about 18x her usual) to Instagram.</li>
-        <li><b>Weekly numbers</b> in four tiers: effort, attention, action and business, compared as rates, not totals.</li>
-      </ul>
-      <p class="label" style="margin-top:28px">5 accounts to learn from</p>
-      <div class="chips"><span class="chip">@annakatehart</span><span class="chip">@kate__mcandrew</span><span class="chip">@sindhurellaa</span><span class="chip">@oldloserinbrooklyn</span><span class="chip">@rachelissan</span></div>
-      <div class="pillars">
-        <div class="pill"><b>Spot the AI</b><small>A weekly insider's guide to judging AI fashion images.</small></div>
-        <div class="pill"><b>The fundraising playbook</b><small>Numbered parts with keyword asks, like her winning reels.</small></div>
-        <div class="pill"><b>Fix this product page</b><small>Short teardowns from her merchandising years.</small></div>
-      </div>
-    </div>
+  <div class="result wide">
+    <div class="audit"><div class="blk"><h3>What&rsquo;s working</h3><div class="acards"><div class="acard ok"><i>01</i><b>Oct 3, “Accelerators” Part 1.</b><p>A contrarian hook names YC and a16z in the first seconds. The list gives real dollar amounts and ends with “comment ACCELERATOR.” It drew 70,062 plays, about 20x her usual, and 756 comments. Part 2 on Oct 15 still drew 12,554 plays, 3.7x usual. Keep the series going.</p></div><div class="acard ok"><i>02</i><b>Premium editorial carousels.</b><p>The Oct 26 “Fundraising Issue” uses a magazine design (80 likes, 14 comments). Aug 12's “How to research VCs,” her best in our data, pairs vintage fashion illustrations with clean text cards (211 likes, 122 comments).</p></div></div></div><div class="blk"><h3>What I&rsquo;d change first</h3><div class="acards"><div class="acard chg"><i>01</i><b>Lead with the claim.</b><p>Aug 23's dilution reel opens “I'm sharing the tips and tactics that I use...” and drew 2,538 plays (0.7x her usual 3,417). Sep 20's fundraising rule reel opens “This rule is so helpful for any founder doing any raise” and drew 1,561 plays (0.5x usual). The Aug 23 chart is unreadable on a phone in the frame review. Put the claim first, the title on screen at 0:00, and proof in frame. Make every visual readable on a phone.</p></div><div class="acard chg"><i>02</i><b>Connect LinkedIn and Instagram.</b><p>Dec 1's “Spot the difference. The designer did.” got about 18x her usual LinkedIn reactions. Instagram has no posts on AI in fashion in our data. Turn the side-by-side into a reel, then post regularly to keep the momentum after a 20x hit.</p></div></div></div><div class="blk"><h3>The category</h3><p class="category">In our data, no founder in AI fashion imagery appears on Instagram on camera. By plays per typical reel, faceless brand pages reach under 4% of follower count, versus about 33% for Vita. The feed is split between hype and fear, and nobody teaches viewers how to judge the images.</p></div><div class="blk"><h3>5 accounts to learn from</h3><table class="acc"><thead><tr><th>Account</th><th>What they do well (format, hook, series, how often)</th><th>One idea for Vita</th></tr></thead><tbody><tr><td>@annakatehart</td><td>Fast brand takes that hook with visual reveals. 2.7 reels/week.</td><td>React to AI fashion news with a side-by-side.</td></tr><tr><td>@kate__mcandrew</td><td>Pitch deck teardowns with money in the hook. 2.0/week.</td><td>Break down one slide from her raise [Lumesa to confirm what can be shown].</td></tr><tr><td>@sindhurellaa</td><td>Numbered shorts and a recurring chef. Finished dish as the hook. 2.1/week.</td><td>Number product page fixes and keep the setup.</td></tr><tr><td>@oldloserinbrooklyn</td><td>Timely industry jokes and trend calls backed by runway evidence. 2.8/week.</td><td>Read the fabric, fit, and color in a product shot.</td></tr><tr><td>@rachelissan</td><td>Named ideas in parts, with keyword comments for reports. 4.1/week.</td><td>Give an image checklist to people who comment CHECK.</td></tr></tbody></table></div><div class="blk"><h3>Pillars and a series</h3><div class="pillars" style="margin-top:0"><div class="pill"><b>Spot the AI</b><small>A weekly insider's guide to judging AI fashion images. Start here based on her LinkedIn hit and the open seat.</small></div><div class="pill"><b>The fundraising playbook</b><small>Number the parts and use keyword CTAs, as in “Behind the Raise” and her winning accelerator reels.</small></div><div class="pill"><b>Fix this product page</b><small>Short teardowns draw on her merchandising work at Bloomingdale's and Jet.com/Walmart and give Lumesa's buyers a fix they can try on their own.</small></div></div></div><div class="blk"><h3>The weekly numbers</h3><div class="tiers"><div class="tier"><b>Effort</b><span>3 reels, 1 carousel, and 2 LinkedIn posts.</span></div><div class="tier"><b>Attention</b><span>Skip rate, percent watched, retention, views vs. usual, and non-follower view share.</span></div><div class="tier"><b>Action</b><span>Sends, saves, follows, and keyword comments per 1,000 views.</span></div><div class="tier"><b>Business</b><span>Brand and retailer DMs, demo requests tied to content, candidates who mention the page, press and podcast invites, and LinkedIn impressions and reactions vs. usual.</span></div></div><p class="tnote">Compare rates, not totals. With Insights access, we set her baselines in week 1.</p></div></div>
     <aside class="downloads" aria-label="Audit downloads">
       <p class="label">Download</p>
       <a class="dl" href="downloads/Part1-Audit.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>Audit</span><small>PDF · 87 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a>
+      <p class="aside-note">The full audit is on this page. Download it only if you want a copy.</p>
     </aside>
   </div>
-  <details><summary>Read the full audit</summary><div class="full" tabindex="0" role="group" aria-label="Full audit"><h1 class="">1. Instagram audit</h1>
-<h2>What's working</h2>
-<ol><li><strong>Oct 3, “Accelerators” Part 1.</strong> A contrarian hook names YC and a16z in the first seconds. The list gives real dollar amounts and ends with “comment ACCELERATOR.” It drew 70,062 plays, about 20x her usual, and 756 comments. Part 2 on Oct 15 still drew 12,554 plays, 3.7x usual. Keep the series going.</li><li><strong>Premium editorial carousels.</strong> The Oct 26 “Fundraising Issue” uses a magazine design (80 likes, 14 comments). Aug 12's “How to research VCs,” her best in our data, pairs vintage fashion illustrations with clean text cards (211 likes, 122 comments).</li></ol>
-<h2>What I'd change first</h2>
-<ol><li><strong>Lead with the claim.</strong> Aug 23's dilution reel opens “I'm sharing the tips and tactics that I use...” and drew 2,538 plays (0.7x her usual 3,417). Sep 20's fundraising rule reel opens “This rule is so helpful for any founder doing any raise” and drew 1,561 plays (0.5x usual). The Aug 23 chart is unreadable on a phone in the frame review. Put the claim first, the title on screen at 0:00, and proof in frame. Make every visual readable on a phone.</li><li><strong>Connect LinkedIn and Instagram.</strong> Dec 1's “Spot the difference. The designer did.” got about 18x her usual LinkedIn reactions. Instagram has no posts on AI in fashion in our data. Turn the side-by-side into a reel, then post regularly to keep the momentum after a 20x hit.</li></ol>
-<h2>The category</h2>
-<p>In our data, no founder in AI fashion imagery appears on Instagram on camera. By plays per typical reel, faceless brand pages reach under 4% of follower count, versus about 33% for Vita. The feed is split between hype and fear, and nobody teaches viewers how to judge the images.</p>
-<h2>5 accounts to learn from</h2>
-<table><thead><tr><th>Account</th><th>What they do well (format, hook, series, how often)</th><th>One idea for Vita</th></tr></thead><tbody><tr><td>@annakatehart</td><td>Fast brand takes that hook with visual reveals. 2.7 reels/week.</td><td>React to AI fashion news with a side-by-side.</td></tr><tr><td>@kate__mcandrew</td><td>Pitch deck teardowns with money in the hook. 2.0/week.</td><td>Break down one slide from her raise [Lumesa to confirm what can be shown].</td></tr><tr><td>@sindhurellaa</td><td>Numbered shorts and a recurring chef. Finished dish as the hook. 2.1/week.</td><td>Number product page fixes and keep the setup.</td></tr><tr><td>@oldloserinbrooklyn</td><td>Timely industry jokes and trend calls backed by runway evidence. 2.8/week.</td><td>Read the fabric, fit, and color in a product shot.</td></tr><tr><td>@rachelissan</td><td>Named ideas in parts, with keyword comments for reports. 4.1/week.</td><td>Give an image checklist to people who comment CHECK.</td></tr></tbody></table>
-<h2>Pillars and a series</h2>
-<ul><li><strong>Spot the AI.</strong> A weekly insider's guide to judging AI fashion images. Start here based on her LinkedIn hit and the open seat.</li><li><strong>The fundraising playbook.</strong> Number the parts and use keyword CTAs, as in “Behind the Raise” and her winning accelerator reels.</li><li><strong>Fix this product page.</strong> Short teardowns draw on her merchandising work at Bloomingdale's and Jet.com/Walmart and give Lumesa's buyers a fix they can try on their own.</li></ul>
-<h2>The weekly numbers</h2>
-<p><strong>Effort</strong> · 3 reels, 1 carousel, and 2 LinkedIn posts.<br><strong>Attention</strong> · Skip rate, percent watched, retention, views vs. usual, and non-follower view share.<br><strong>Action</strong> · Sends, saves, follows, and keyword comments per 1,000 views.<br><strong>Business</strong> · Brand and retailer DMs, demo requests tied to content, candidates who mention the page, press and podcast invites, and LinkedIn impressions and reactions vs. usual.</p>
-<p>Compare rates, not totals.<br>With Insights access, we set her baselines in week 1.</p></div></details>
 </div>
 </section>
 
