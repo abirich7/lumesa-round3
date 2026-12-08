@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vita Mallela founder page · Round 3 work</title>
+<meta name="description" content="Round 3 work for the Lumesa founder page: audit, reel re-edits, an AI news reel, a carousel and a bonus story reel, with every file ready to download.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:title" content="Vita Mallela founder page · Round 3 work">
+<meta property="og:description" content="The brief, what we made for each part, and every file to download.">
+<meta property="og:image" content="https://abirich7.github.io/lumesa-round3/assets/img/og.jpg">
+<meta property="og:url" content="https://abirich7.github.io/lumesa-round3/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2318161a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' fill='%23f7f4ee' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f7f4ee; --paper-2:#efeae1; --ink:#18161a; --ink-2:#3a3640; --muted:#6e6873; --line:#e2dbcf;
+  --accent:#6a48f0; --accent-soft:#ece7ff; --night:#0f0e12; --night-2:#1a1820;
+  --serif:'Instrument Serif',Georgia,'Times New Roman',serif;
+  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  --r:14px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+nav.links a:focus-visible,.reel video:focus-visible,.full:focus-visible,.gallery:focus-visible{outline-offset:-3px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;border-radius:8px;z-index:99}
+.skip:focus{left:12px}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(247,244,238,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.top.scrolled{border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:64px}
+.brand{font:400 22px/1 var(--serif);text-decoration:none;letter-spacing:.2px;white-space:nowrap}
+.brand i{color:#57515c}
+nav.links{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+nav.links::-webkit-scrollbar{display:none}
+nav.links a{font-size:14px;color:var(--ink-2);text-decoration:none;padding:7px 12px;border-radius:999px;white-space:nowrap}
+nav.links a:hover,nav.links a.on{background:var(--paper-2);color:var(--ink)}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font:500 15px/1 var(--sans);text-decoration:none;padding:14px 20px;border-radius:999px;border:1px solid var(--ink);transition:transform .15s,background .15s,color .15s}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.solid{background:var(--ink);color:var(--paper)}
+.btn.solid:hover{background:#000;transform:translateY(-1px)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+.btn small{font-size:12px;opacity:.65;font-weight:400}
+
+/* hero */
+.hero{padding:80px 24px 56px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
+.stack{position:relative;height:540px}
+.stack img{position:absolute;border-radius:16px;box-shadow:0 30px 60px -28px rgba(24,22,26,.55),0 2px 6px rgba(24,22,26,.08);border:6px solid #fff;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.stack .s1{width:46%;left:2%;top:40px;transform:rotate(-7deg)}
+.stack .s2{width:50%;left:27%;top:0;transform:rotate(1.5deg);z-index:2}
+.stack .s3{width:44%;right:0;top:110px;transform:rotate(8deg)}
+.stack:hover .s1{transform:rotate(-10deg) translateX(-10px)}
+.stack:hover .s3{transform:rotate(11deg) translateX(10px)}
+.kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 22px}
+.hero h1{font:400 clamp(48px,8.2vw,104px)/.95 var(--serif);letter-spacing:-1.5px;margin:0 0 26px;max-width:11ch}
+.hero h1 em{color:var(--accent)}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--ink-2);max-width:56ch;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.meta{margin-top:30px;font-size:14px;color:var(--muted)}
+
+/* overview cards */
+.overview{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;padding:8px 24px 24px}
+.ov{display:block;text-decoration:none;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 18px 20px;transition:transform .15s,border-color .15s,box-shadow .15s}
+.ov:hover{transform:translateY(-2px);border-color:#cfc6b8;box-shadow:0 10px 30px -18px rgba(24,22,26,.35)}
+.ov b{display:block;font:400 34px/1 var(--serif);color:var(--accent);margin-bottom:10px}
+.ov span{display:block;font-weight:600;font-size:15px;margin-bottom:4px}
+.ov small{display:block;color:var(--muted);font-size:13px;line-height:1.45}
+
+/* sections */
+section.part{padding:88px 0;border-top:1px solid var(--line)}
+.head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px 40px;align-items:end;margin-bottom:36px}
+.num{font:400 15px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 14px}
+.head h2{font:400 clamp(36px,5vw,60px)/1 var(--serif);letter-spacing:-.6px;margin:0}
+.ask{grid-column:1/-1;display:grid;grid-template-columns:120px 1fr;gap:16px;background:var(--paper-2);border-radius:var(--r);padding:18px 22px;font-size:15px;color:var(--ink-2)}
+.ask b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;padding-top:3px}
+.ask p{margin:0}
+.result{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:start}
+.label{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:0 0 14px}
+ul.points{list-style:none;padding:0;margin:0}
+ul.points li{position:relative;padding:12px 0 12px 26px;border-bottom:1px solid var(--line)}
+ul.points li:last-child{border-bottom:0}
+ul.points li::before{content:"";position:absolute;left:2px;top:21px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+ul.points b{font-weight:600}
+
+/* downloads */
+.downloads{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px;position:sticky;top:84px}
+.dl{display:flex;align-items:center;gap:14px;padding:12px 12px;margin:0 -8px;border-radius:10px;text-decoration:none;transition:background .15s}
+.dl:hover{background:var(--paper)}
+.dl .ic{width:38px;height:38px;border-radius:10px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;flex:none}
+.dl .ic svg{width:18px;height:18px}
+.dl .t{flex:1;min-width:0}
+.dl .t span{display:block;font-weight:500;font-size:15px}
+.dl .t small{display:block;color:var(--muted);font-size:13px}
+.dl .arrow{color:var(--muted);transition:transform .15s,color .15s}
+.dl:hover .arrow{transform:translateY(2px);color:var(--ink)}
+
+/* chips */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 0}
+.chip{font-size:13px;padding:6px 12px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--ink-2)}
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 0}
+.pill{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.pill b{display:block;font:400 24px/1.1 var(--serif);margin-bottom:8px}
+.pill small{color:var(--muted);font-size:14px;line-height:1.5;display:block}
+
+/* reels */
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 28px}
+.reel{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#ddd5c8}
+.reel .cap{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.reel .cap b{font-weight:600;font-size:15px}
+.reel .cap b em{font-style:normal;color:var(--accent);margin-right:6px}
+.reel .cap small{color:var(--muted);font-size:13px;line-height:1.45;flex:1}
+.mini{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.mini a{font-size:13px;font-weight:500;text-decoration:none;padding:7px 12px;border-radius:999px;border:1px solid var(--line);display:inline-flex;gap:6px;align-items:center}
+.mini a:hover{border-color:var(--ink);background:var(--ink);color:var(--paper)}
+.mini svg{width:14px;height:14px}
+
+/* script */
+.script{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px 30px;margin-top:28px}
+.script p{margin:0 0 12px;font:400 21px/1.45 var(--serif)}
+.script p:last-child{margin:0}
+.hooks{counter-reset:h;list-style:none;padding:0;margin:0}
+.hooks li{counter-increment:h;position:relative;padding:12px 0 12px 40px;border-bottom:1px solid var(--line);font:400 20px/1.4 var(--serif)}
+.hooks li:last-child{border-bottom:0}
+.hooks li::before{content:counter(h);position:absolute;left:0;top:13px;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);font:500 13px/24px var(--sans);text-align:center;color:var(--muted)}
+.hooks li.rec::after{content:"Recommended";margin-left:10px;font:500 11px/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:5px 8px;border-radius:999px;vertical-align:3px}
+.kit{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}
+.kit div{background:var(--paper-2);border-radius:var(--r);padding:16px}
+.kit b{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:8px}
+.kit span{font-size:15px;line-height:1.45;display:block}
+
+/* carousel: dark band */
+section.dark{background:var(--night);color:#f1eff5;border-top:0}
+section.dark .num{color:#a995ff}
+section.dark .ask{background:var(--night-2);color:#cfcbd8}
+section.dark .ask b,section.dark .label,section.dark .kit b{color:#8f8a99}
+section.dark ul.points li{border-color:#2a2732}
+section.dark ul.points li::before{background:#a995ff}
+section.dark .downloads{background:var(--night-2);border-color:#2a2732}
+section.dark .dl:hover{background:#24212b}
+section.dark .dl .ic{background:#2b2545;color:#b9a8ff}
+section.dark .dl .t small,section.dark .dl .arrow{color:#8f8a99}
+section.dark .dl:hover .arrow{color:#a995ff}
+section.dark .full code{background:#24212b}
+section.dark .kit div{background:var(--night-2)}
+section.dark details{border-color:#2a2732}
+section.dark details[open]{background:var(--night-2)}
+section.dark .full{color:#d9d5e2}
+section.dark .full th{background:#24212b} section.dark .full th,section.dark .full td{border-color:#2f2b38}
+section.dark .full blockquote{background:#24212b}
+.gallery{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 48px) / 3.4);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 18px;margin:8px 0 6px;scrollbar-color:#8f8a99 var(--night)}
+.gallery figure{margin:0;min-width:0;scroll-snap-align:start}
+.gallery img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:12px;background:#1a1820}
+.gallery figcaption{font-size:13px;color:#8f8a99;margin-top:8px}
+.note{font-size:13px;color:#8f8a99;margin:4px 0 0}
+
+/* full text */
+details{margin-top:28px;border:1px solid var(--line);border-radius:var(--r);transition:background .2s}
+details[open]{background:#fff}
+summary{cursor:pointer;list-style:none;padding:16px 20px;font-weight:500;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font:300 24px/1 var(--sans);color:var(--muted);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+.full{padding:4px 24px 24px;font-size:15px;color:var(--ink-2);overflow-x:auto}
+.full h1{display:none}
+.full h2{font:400 26px/1.2 var(--serif);color:inherit;margin:26px 0 10px}
+.full h3{font-size:15px;margin:18px 0 6px}
+.full table{border-collapse:collapse;width:100%;font-size:14px;margin:8px 0 16px}
+.full th{background:var(--paper-2);text-align:left;font-weight:600}
+.full th,.full td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+.full blockquote{margin:8px 0 16px;padding:12px 16px;border-left:3px solid var(--accent);background:var(--paper);border-radius:0 10px 10px 0}
+.full blockquote p{margin:0 0 6px}
+.full code{font-size:13px;background:var(--paper-2);padding:1px 5px;border-radius:4px}
+.full img{border-radius:10px;margin:8px 0}
+.full .grid{display:none}
+
+footer{padding:56px 0 72px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer b{font:400 22px/1 var(--serif);color:var(--ink);font-weight:400}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:1fr}
+  .stack{height:420px;max-width:520px}
+  .overview{grid-template-columns:repeat(3,1fr)}
+  .result{grid-template-columns:1fr}
+  .downloads{position:static}
+  .reels{grid-template-columns:repeat(2,1fr)}
+  .kit{grid-template-columns:repeat(2,1fr)}
+  .gallery{grid-auto-columns:calc((100% - 16px) / 2.2)}
+}
+@media (max-width:640px){
+  .wrap{padding:0 18px}
+  .bar{height:auto;flex-wrap:wrap;gap:2px 12px;padding-block:10px 6px}
+  .bar nav.links{margin-left:-10px;width:calc(100% + 10px)}
+  nav.links a{padding:6px 10px;font-size:13px}
+  html{scroll-padding-top:104px}
+  .hero{padding:48px 18px 32px}
+  .overview{padding:8px 18px 24px}
+  .stack{height:300px}
+  .overview{grid-template-columns:1fr 1fr}
+  .overview .ov:last-child{grid-column:1/-1}
+  section.part{padding:64px 0}
+  .head{grid-template-columns:1fr}
+  .ask{grid-template-columns:1fr;gap:6px}
+  .pillars{grid-template-columns:1fr}
+  .reels{grid-auto-flow:column;grid-template-columns:none;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory}
+  .reel{scroll-snap-align:start}
+  .kit{grid-template-columns:1fr}
+  .gallery{grid-auto-columns:80%}
+  .reel{min-width:0}
+  .script{padding:22px}
+  .script p{font-size:19px}
+  .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#main">Round 3 <i>· Vita Mallela</i></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#audit">Audit</a><a href="#reels">Reels</a><a href="#news">News reel</a><a href="#carousel">Carousel</a><a href="#bonus">Bonus</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap hero">
+  <div>
+  <p class="kicker">Lumesa · Social Media Strategist, Founder Page</p>
+  <h1>Vita Mallela's founder page, <em>round three.</em></h1>
+  <p class="lede">Four tasks from the brief and one extra. For each one: the question, what we made, and the files right next to it.</p>
+  <div class="cta">
+    <a class="btn solid" href="downloads/Round3-Full-Package.pdf" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Full package <small>PDF · 11.1 MB</small></a>
+    <a class="btn ghost" href="downloads/Round3-All-Files.zip" download><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M12 3v2M12 7v2M12 11v2"/><rect x="10" y="14" width="4" height="4" rx="1"/></svg>All documents <small>ZIP · 38.9 MB</small></a>
+  </div>
+  <p class="meta">Prepared by Abirich · December 9, 2026</p>
+  </div>
+  <div class="stack" aria-hidden="true">
+    <img class="s1" src="assets/img/x5-07.jpg" alt="">
+    <img class="s2" src="assets/img/2_ReelA_T4_cinematic_serif.jpg" alt="">
+    <img class="s3" src="assets/img/x5-01.jpg" alt="">
+  </div>
+</div>
+
+<nav class="wrap overview" aria-label="Overview">
+  <a class="ov" href="#audit"><b>01</b><span>Audit</span><small>What works, what to change, 5 accounts, 3 pillars</small></a>
+  <a class="ov" href="#reels"><b>02</b><span>Reel re-edits</span><small>One cut, four styles, under 2 minutes</small></a>
+  <a class="ov" href="#news"><b>03</b><span>AI news reel</span><small>"Almost Right," about 49 seconds, 3 hooks</small></a>
+  <a class="ov" href="#carousel"><b>04</b><span>Carousel</span><small>"The AI Issue Nº 01," 8 slides</small></a>
+  <a class="ov" href="#bonus"><b>+</b><span>Bonus</span><small>"Four Nos," her own story</small></a>
+</nav>
+
+<!-- 1 AUDIT -->
+<section class="part" id="audit">
+<div class="wrap">
+  <div class="head">
+    <div><p class="num">Part 01</p><h2>Audit and competitor scan</h2></div>
+    <div class="ask"><b>The ask</b><p>One page. What works on her Instagram and what to change first, naming posts. 3 to 5 accounts to learn from, each with one idea to adapt. 2 to 3 content pillars or a series. The numbers to watch each week.</p></div>
+  </div>
+  <div class="result">
+    <div>
+      <p class="label">What we found</p>
+      <ul class="points">
+        <li><b>Working:</b> the Oct 3 "Accelerators" reel. A contrarian hook naming YC and a16z drew 70,062 plays, about 20x her usual, and 756 comments.</li>
+        <li><b>Working:</b> her editorial carousels. "How to research VCs" is her best, with 122 comments.</li>
+        <li><b>Change first:</b> lead with the claim. Weak openers like "I'm sharing the tips..." drew 0.5x to 0.7x her usual plays.</li>
+        <li><b>Change first:</b> bring her LinkedIn AI-in-fashion hit (about 18x her usual) to Instagram.</li>
+        <li><b>Weekly numbers</b> in four tiers: effort, attention, action and business, compared as rates, not totals.</li>
+      </ul>
+      <p class="label" style="margin-top:28px">5 accounts to learn from</p>
+      <div class="chips"><span class="chip">@annakatehart</span><span class="chip">@kate__mcandrew</span><span class="chip">@sindhurellaa</span><span class="chip">@oldloserinbrooklyn</span><span class="chip">@rachelissan</span></div>
+      <div class="pillars">
+        <div class="pill"><b>Spot the AI</b><small>A weekly insider's guide to judging AI fashion images.</small></div>
+        <div class="pill"><b>The fundraising playbook</b><small>Numbered parts with keyword asks, like her winning reels.</small></div>
+        <div class="pill"><b>Fix this product page</b><small>Short teardowns from her merchandising years.</small></div>
+      </div>
+    </div>
+    <aside class="downloads" aria-label="Audit downloads">
+      <p class="label">Download</p>
+      <a class="dl" href="downloads/Part1-Audit.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>Audit</span><small>PDF · 87 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a>
+    </aside>
+  </div>
+  <details><summary>Read the full audit</summary><div class="full" tabindex="0" role="group" aria-label="Full audit"><h1 class="">1. Instagram audit</h1>
+<h2>What's working</h2>
+<ol><li><strong>Oct 3, “Accelerators” Part 1.</strong> A contrarian hook names YC and a16z in the first seconds. The list gives real dollar amounts and ends with “comment ACCELERATOR.” It drew 70,062 plays, about 20x her usual, and 756 comments. Part 2 on Oct 15 still drew 12,554 plays, 3.7x usual. Keep the series going.</li><li><strong>Premium editorial carousels.</strong> The Oct 26 “Fundraising Issue” uses a magazine design (80 likes, 14 comments). Aug 12's “How to research VCs,” her best in our data, pairs vintage fashion illustrations with clean text cards (211 likes, 122 comments).</li></ol>
+<h2>What I'd change first</h2>
+<ol><li><strong>Lead with the claim.</strong> Aug 23's dilution reel opens “I'm sharing the tips and tactics that I use...” and drew 2,538 plays (0.7x her usual 3,417). Sep 20's fundraising rule reel opens “This rule is so helpful for any founder doing any raise” and drew 1,561 plays (0.5x usual). The Aug 23 chart is unreadable on a phone in the frame review. Put the claim first, the title on screen at 0:00, and proof in frame. Make every visual readable on a phone.</li><li><strong>Connect LinkedIn and Instagram.</strong> Dec 1's “Spot the difference. The designer did.” got about 18x her usual LinkedIn reactions. Instagram has no posts on AI in fashion in our data. Turn the side-by-side into a reel, then post regularly to keep the momentum after a 20x hit.</li></ol>
+<h2>The category</h2>
+<p>In our data, no founder in AI fashion imagery appears on Instagram on camera. By plays per typical reel, faceless brand pages reach under 4% of follower count, versus about 33% for Vita. The feed is split between hype and fear, and nobody teaches viewers how to judge the images.</p>
+<h2>5 accounts to learn from</h2>
+<table><thead><tr><th>Account</th><th>What they do well (format, hook, series, how often)</th><th>One idea for Vita</th></tr></thead><tbody><tr><td>@annakatehart</td><td>Fast brand takes that hook with visual reveals. 2.7 reels/week.</td><td>React to AI fashion news with a side-by-side.</td></tr><tr><td>@kate__mcandrew</td><td>Pitch deck teardowns with money in the hook. 2.0/week.</td><td>Break down one slide from her raise [Lumesa to confirm what can be shown].</td></tr><tr><td>@sindhurellaa</td><td>Numbered shorts and a recurring chef. Finished dish as the hook. 2.1/week.</td><td>Number product page fixes and keep the setup.</td></tr><tr><td>@oldloserinbrooklyn</td><td>Timely industry jokes and trend calls backed by runway evidence. 2.8/week.</td><td>Read the fabric, fit, and color in a product shot.</td></tr><tr><td>@rachelissan</td><td>Named ideas in parts, with keyword comments for reports. 4.1/week.</td><td>Give an image checklist to people who comment CHECK.</td></tr></tbody></table>
+<h2>Pillars and a series</h2>
+<ul><li><strong>Spot the AI.</strong> A weekly insider's guide to judging AI fashion images. Start here based on her LinkedIn hit and the open seat.</li><li><strong>The fundraising playbook.</strong> Number the parts and use keyword CTAs, as in “Behind the Raise” and her winning accelerator reels.</li><li><strong>Fix this product page.</strong> Short teardowns draw on her merchandising work at Bloomingdale's and Jet.com/Walmart and give Lumesa's buyers a fix they can try on their own.</li></ul>
+<h2>The weekly numbers</h2>
+<p><strong>Effort</strong> · 3 reels, 1 carousel, and 2 LinkedIn posts.<br><strong>Attention</strong> · Skip rate, percent watched, retention, views vs. usual, and non-follower view share.<br><strong>Action</strong> · Sends, saves, follows, and keyword comments per 1,000 views.<br><strong>Business</strong> · Brand and retailer DMs, demo requests tied to content, candidates who mention the page, press and podcast invites, and LinkedIn impressions and reactions vs. usual.</p>
+<p>Compare rates, not totals.<br>With Insights access, we set her baselines in week 1.</p></div></details>
+</div>
+</section>
+
+<!-- 2 REELS -->
+<section class="part" id="reels">
+<div class="wrap">
+  <div class="head">
+    <div><p class="num">Part 02</p><h2>Reel re-edits</h2></div>
+    <div class="ask"><b>The ask</b><p>Re-edit the reels from the raw footage in our recommended style. Under 2 minutes each, with on-screen text, captions and a cover frame, plus a short note on what changed and why.</p></div>
+  </div>
+  <p class="label">The four edits · 64.8 seconds each</p>
+  <div class="reels"><article class="reel"><video controls playsinline preload="none" poster="assets/img/1_ReelA_T2_program_cards.jpg" aria-label="Edit 1: Program cards"><source src="assets/video/1_ReelA_T2_program_cards.mp4" type="video/mp4"></video><div class="cap"><b><em>1</em>Program cards</b><small>A fact card for each program on top, Vita below. Easy to screenshot.</small><div class="mini"><a href="assets/video/1_ReelA_T2_program_cards.mp4" download aria-label="Download Program cards, MP4, 21.1 MB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>MP4 · 21.1 MB</a></div></div></article><article class="reel"><video controls playsinline preload="none" poster="assets/img/2_ReelA_T4_cinematic_serif.jpg" aria-label="Edit 2: Cinematic serif"><source src="assets/video/2_ReelA_T4_cinematic_serif.mp4" type="video/mp4"></video><div class="cap"><b><em>2</em>Cinematic serif</b><small>Calm serif captions, slow push-ins and cream logo cards. Reads premium.</small><div class="mini"><a href="assets/video/2_ReelA_T4_cinematic_serif.mp4" download aria-label="Download Cinematic serif, MP4, 24.9 MB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>MP4 · 24.9 MB</a></div></div></article><article class="reel"><video controls playsinline preload="none" poster="assets/img/3_ReelA_T6_minidoc_broll.jpg" aria-label="Edit 3: Mini-doc b-roll"><source src="assets/video/3_ReelA_T6_minidoc_broll.mp4" type="video/mp4"></video><div class="cap"><b><em>3</em>Mini-doc b-roll</b><small>Real program pages and map pins on screen, as proof.</small><div class="mini"><a href="assets/video/3_ReelA_T6_minidoc_broll.mp4" download aria-label="Download Mini-doc b-roll, MP4, 30.5 MB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>MP4 · 30.5 MB</a></div></div></article><article class="reel"><video controls playsinline preload="none" poster="assets/img/4_ReelA_T7_launch_3d.jpg" aria-label="Edit 4: Launch 3D"><source src="assets/video/4_ReelA_T7_launch_3d.mp4" type="video/mp4"></video><div class="cap"><b><em>4</em>Launch 3D</b><small>Floating 3D cards and number counters for the big numbers.</small><div class="mini"><a href="assets/video/4_ReelA_T7_launch_3d.mp4" download aria-label="Download Launch 3D, MP4, 30.7 MB"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>MP4 · 30.7 MB</a></div></div></article></div>
+  <div class="result">
+    <div>
+      <p class="label">What changed and why</p>
+      <ul class="points">
+        <li><b>One shoot, four styles.</b> The footage is one shoot, so we made one strong cut and edited it four ways to compare on the same footage.</li>
+        <li><b>Same hook, shorter intro.</b> "Applying only to YC or a16z is a rookie move" stays first. The intro keeps the proof and drops about 3 seconds.</li>
+        <li><b>Six programs.</b> AI2 Incubator is back. Known names come first, and the AI programs are the reward for staying.</li>
+        <li><b>Clean frames.</b> Only takes with her whole head in frame. Nothing covers her face, captions are always on, and there is no music.</li>
+      </ul>
+    </div>
+    <aside class="downloads" aria-label="Reel downloads">
+      <p class="label">Download</p>
+      <a class="dl" href="downloads/Part2-Reel-Notes.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>What changed, with covers</span><small>PDF · 260 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a><a class="dl" href="downloads/Part2-Reel-Captions.srt" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg></span><span class="t"><span>Captions file</span><small>SRT · 2 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a><a class="dl" href="downloads/Part2-Reel-Covers.zip" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span><span class="t"><span>Four covers</span><small>ZIP · PNG · 7.0 MB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a>
+    </aside>
+  </div>
+  <details><summary>Read the full note on what changed</summary><div class="full" tabindex="0" role="group" aria-label="Full reel notes"><h1 class="">2. Reel re-edit: what changed and why</h1>
+<p><strong>Reel:</strong> "Accelerators Part 2" (6 accelerators beyond YC and a16z). All four edits share one cut: 64.8 s, 1080 x 1920, built only from the raw footage Lumesa shared.</p>
+<p><strong>Why one reel:</strong> the raw footage is a single shoot, the Oct 15 "Accelerators Part 2" reel. As we discussed by phone on Dec 3, both edits come from this footage. So we made one strong cut and edited it in four styles, so you can compare the styles on the same footage.</p>
+<p><strong>Files</strong> (in <code>final-edits/</code>, in the order we suggest):</p>
+<ol><li><code>1_ReelA_T2_program_cards.mp4</code></li><li><code>2_ReelA_T4_cinematic_serif.mp4</code></li><li><code>3_ReelA_T6_minidoc_broll.mp4</code></li><li><code>4_ReelA_T7_launch_3d.mp4</code></li></ol>
+<p>Also: <code>ReelA.srt</code> (captions file, 28 cues) and <code>covers/</code> (one cover per edit, plus <code>covers_sheet.jpg</code>).</p>
+<h2>The cut (same in all four)</h2>
+<table><thead><tr><th>What</th><th>Posted reel</th><th>New edit</th><th>Why</th></tr></thead><tbody><tr><td>Opening</td><td>"Applying only to YC or a16z is a rookie move."</td><td>Same hook, kept first</td><td>It already works: a strong opinion in the first 3 seconds.</td></tr><tr><td>Intro</td><td>"I'm Vita, I've raised $7.5 million in venture capital and I'm un-gatekeeping the tips and tactics that I use to get there."</td><td>"I'm Vita. I've raised over $7.5 million in venture capital."</td><td>Keeps the proof and drops about 3 seconds that add no new information.</td></tr><tr><td>Programs</td><td>5 programs: Betaworks, Conviction Embed, Techstars, 500 Global, Alchemist</td><td>6 programs, with AI2 Incubator added back</td><td>She filmed it, but the posted edit cut it. It makes three AI programs in a row (Betaworks, Conviction Embed, AI2), which fits an AI founder's audience.</td></tr><tr><td>Order</td><td>Starts with Betaworks</td><td>Starts with Techstars ("this one you probably have heard of"), then 500 Global, then the three AI programs, then Alchemist</td><td>Known names first earn trust, and the less known AI programs become the reward for staying.</td></tr><tr><td>Detail lines</td><td></td><td>Adds "across AWS, OpenAI and more", "alumni in over 80 countries" and the Alchemist round line</td><td>These are concrete details from her own takes, and concrete details are what get a list saved.</td></tr><tr><td>Framing</td><td></td><td>Only takes where her whole head is in frame (some raw takes cut off the top of her head)</td><td>It looks cleaner, and nothing sits on her face.</td></tr><tr><td>End</td><td>"Comment accelerator"</td><td>Kept</td><td>On her page this exact ask worked (756 comments on ACCELERATOR) because people want the links right away.</td></tr></tbody></table>
+<h2>The four edits</h2>
+<p><strong>1. Program cards (T2).</strong> The screen splits: a fact card on top for each program (logo, name, the key number), and Vita below. The captions sit under her chin.<br><em>Why:</em> it's a list reel, so each program gets its own clear card that someone can screenshot. Our study of list reels in the same format pointed to this style first.</p>
+<p><strong>2. Cinematic serif (T4).</strong> Calm serif captions, slow push-in zooms on key lines, and cream logo cards. Key program pages show full screen for a beat.<br><em>Why:</em> it matches her own look (fashion, editorial) more than a fast creator style does. It reads as premium, which suits a fashion founder.</p>
+<p><strong>3. Mini-doc b-roll (T6).</strong> It cuts away to each program's real web page and to map pins for about half the reel. When she's on camera inside a company's part, that company's logo sits on the right, beside her.<br><em>Why:</em> the program pages on screen act as proof (you see the source, not only hear it). The side logo tells viewers which program they're on at any moment.</p>
+<p><strong>4. Launch 3D (T7).</strong> Floating 3D cards for each program, glass counters for "$1.2M" and "$200M", and a Lumesa end card.<br><em>Why:</em> this is the most "AI company" look of the four, made for the big numbers. The end card connects the founder's advice back to Lumesa.</p>
+<h2>Rules every edit follows</h2>
+<ul><li>No graphic covers her face. Each build checks her face area automatically.</li><li>Captions are on in every edit, and the <code>.srt</code> is ready for Instagram's caption upload.</li><li>No music, so her voice stays clear.</li><li>Under 2 minutes (64.8 s).</li><li>The covers use one clean frame from the hook, with the title "6 accelerators beyond YC and a16z" in each edit's own type style, kept inside the 4:5 grid crop.</li></ul>
+<h2>Fact notes (checked on each program's own page, 7 and 8 Dec 2026)</h2>
+<p>Her voice is from October, and some terms have changed since then. What we did:</p>
+<table><thead><tr><th>Line</th><th>What the program's page says now</th><th>What we did</th></tr></thead><tbody><tr><td>Betaworks "13-week"</td><td>The camp page says 12 weeks (a 2025 post says 13)</td><td>"13-week" is never on screen, and the captions read "a hands-on program".</td></tr><tr><td>Techstars $220K</td><td>Confirmed on the Techstars FAQ</td><td>Shown</td></tr><tr><td>Conviction Embed $250K + $1.2M credits</td><td>Confirmed ($350K AWS + $350K Azure + $500K+ others)</td><td>Shown</td></tr><tr><td>Betaworks / Hugging Face</td><td>Confirmed on the camp page</td><td>Shown</td></tr><tr><td>500 Global "$150K for 6%"</td><td><strong>Out of date.</strong> The current page offers "up to $50K right away" (500 Fellowship)</td><td>Shown as she said it in October. See below</td></tr><tr><td>AI2 Incubator "$100K to $600K" and "$200M pool"</td><td><strong>Out of date.</strong> It's now called AI House (June 2026) and invests about $1M up front. The $200M pool isn't on its current pages</td><td>Shown as she said it in October, under the name she says, "AI2 Incubator". See below</td></tr><tr><td>Alchemist "more than half close a round within a year"</td><td>Only in a 2019 source</td><td>Spoken only, not on a card</td></tr><tr><td>500 Global "80 countries"</td><td>Found in 500's press page</td><td>Spoken only, not on a card</td></tr></tbody></table>
+<p><strong>Terms change.</strong> We suggest the post caption adds one line: "Terms as of Oct 2026. Check each program's site for current terms." If Lumesa prefers, we can add the same short note on screen on the 500 Global and AI2 lines, or Vita can re-record those two lines.</p></div></details>
+</div>
+</section>
+
+<!-- 3 NEWS -->
+<section class="part" id="news">
+<div class="wrap">
+  <div class="head">
+    <div><p class="num">Part 03</p><h2>AI news reel: <em>"Almost Right"</em></h2></div>
+    <div class="ask"><b>The ask</b><p>A story from the last 30 days where AI meets fashion, retail or creators. A 45 to 60 second script, three hooks, on-screen text notes and sources. No made-up facts.</p></div>
+  </div>
+  <div class="result">
+    <div>
+      <p class="label">The story · Nov 17, 2026</p>
+      <ul class="points">
+        <li>A designer put a retailer's product photos of his own pieces next to the real ones. <b>Warped embroidery, a bent zipper, a hook that grew.</b></li>
+        <li>The retailer called it "virtual try-on," took the photos down and owned it. It never said it used AI, and we never name it.</li>
+        <li><b>Why Vita:</b> she builds AI product photos. The risk isn't the bad photo you catch. It's the almost-right one you don't.</li>
+      </ul>
+      <p class="label" style="margin-top:28px">Three hooks</p>
+      <ol class="hooks">
+        <li class="rec">A designer found his own jacket online, with details he never designed.</li>
+        <li>The most dangerous product photo isn't the ugly one. It's the one that's almost right.</li>
+        <li>Something was wrong with these jacket photos. It took the designer to see it.</li>
+      </ol>
+    </div>
+    <aside class="downloads" aria-label="News reel downloads">
+      <p class="label">Download</p>
+      <a class="dl" href="downloads/Part3-AI-News-Reel.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>Script, hooks, caption, sources</span><small>PDF · 114 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a>
+    </aside>
+  </div>
+  <div class="kit">
+    <div><b>First line</b><span>"Almost right gets past everyone."</span></div>
+    <div><b>Post</b><span>Tuesday, 12:00 PM ET</span></div>
+    <div><b>Hashtags</b><span>#AIfashion #fashiontech #ecommerce #productphotography #retailtech</span></div>
+    <div><b>Call to action</b><span>"That's The AI Issue, Nº 02. Follow so you don't miss it."</span></div>
+  </div>
+  <div class="script" role="group" aria-label="Script, with hook 1"><p>A designer found his own jacket online, with details he never designed.</p><p>Not a fake store. A real one. Selling his real jacket.</p><p>I&#x27;m Vita. I build the AI that makes product photos for fashion brands. So this story is about my job.</p><p>At first glance, the photos looked fine. That&#x27;s the problem. Almost right gets past everyone.</p><p>Everyone except him. On November 17, Reese Cooper put the photos next to the real pieces. The embroidery, warped. The zipper, bent. A small hook that grew.</p><p>So who takes the blame? You&#x27;d think the store.</p><p>But Cooper said it best. Shoppers aren&#x27;t upset with the store. They&#x27;re mad at the brand.</p><p>The store called it virtual try-on, took the photos down and owned it.</p><p>So the risk isn&#x27;t the bad photo you catch. It&#x27;s the almost-right one you don&#x27;t.</p><p>The fix is one step a lot of teams skip. Follow, and I&#x27;ll show you which one.</p></div>
+  <details><summary>Read the full part: on-screen text, caption, sources</summary><div class="full" tabindex="0" role="group" aria-label="Full news reel part"><h1 class="">3. AI news reel: "Almost Right"</h1>
+<p><strong>The story (Nov 17, 2026):</strong> designer Reese Cooper posted a retailer's product photos of his own pieces next to the real ones. The photos were almost right: warped embroidery, a bent zipper, a small hook that grew. The retailer said the images came from "virtual try-on," took them down and took "full accountability." It never said it used AI.</p>
+<p><strong>Why this story for Vita:</strong> it is her job in one picture. She builds AI product photos for fashion brands, so she can say what most people miss: the risk isn't the bad photo you catch, it's the almost-right one you don't. The reel stays fair to the retailer and never names it.</p>
+<p><strong>Length:</strong> about 49 seconds.</p>
+<h2>3 hook options</h2>
+<ol><li><strong>(recommended)</strong> "A designer found his own jacket online, with details he never designed."</li><li>"The most dangerous product photo isn't the ugly one. It's the one that's almost right."</li><li>"Something was wrong with these jacket photos. It took the designer to see it."</li></ol>
+<h2>Script (with hook 1)</h2>
+<blockquote><p>A designer found his own jacket online, with details he never designed.</p><p>Not a fake store. A real one. Selling his real jacket.</p><p>I'm Vita. I build the AI that makes product photos for fashion brands. So this story is about my job.</p><p>At first glance, the photos looked fine. That's the problem. Almost right gets past everyone.</p><p>Everyone except him. On November 17, Reese Cooper put the photos next to the real pieces. The embroidery, warped. The zipper, bent. A small hook that grew.</p><p>So who takes the blame? You'd think the store.</p><p>But Cooper said it best. Shoppers aren't upset with the store. They're mad at the brand.</p><p>The store called it virtual try-on, took the photos down and owned it.</p><p>So the risk isn't the bad photo you catch. It's the almost-right one you don't.</p><p>The fix is one step a lot of teams skip. Follow, and I'll show you which one.</p></blockquote>
+<h2>On-screen text</h2>
+<ul><li>A held label at the top for the whole reel: <strong>ALMOST RIGHT</strong>.</li><li>0:00: the hook as a title, so the point is on screen before she says it.</li><li>The details start hidden (a blurred card). At "Everyone except him," they appear one by one: <strong>embroidery, warped / zipper, bent / hook, grew</strong>.</li><li>"They're mad at the brand." as a full-width quote card, credited to Reese Cooper.</li><li>Ends on "1 step teams skip" with a "Nº 02" tag, so the follow has a reason.</li><li>Captions on throughout. Nothing covers her face.</li></ul>
+<p><strong>[Lumesa to confirm: "the one step" is the human sign-off against the real piece, and Vita will film Nº 02.]</strong></p>
+<h2>Caption (Vita's voice)</h2>
+<blockquote><p>Almost right gets past everyone.</p><p>On Nov 17, designer Reese Cooper put a retailer's product photos of his pieces next to the real ones. Warped embroidery. A bent zipper. A small hook that suddenly wasn't small.</p><p>The retailer pointed to virtual try-on, took the images down and owned it.</p><p>Here's the part I keep thinking about. When the order doesn't match the photo, shoppers don't blame the tool. They blame the brand.</p><p>AI is the right instinct. Shipping it unchecked isn't. A crease is information. So is a zipper.</p><p>The fix is one step a lot of teams skip. That's The AI Issue, Nº 02. Follow so you don't miss it.</p><p>Sources: Complex, The FADER, Vogue. Shopper data: Baymard via Retail Insider.</p></blockquote>
+<h2>Hashtags</h2>
+<p><code>#AIfashion #fashiontech #ecommerce #productphotography #retailtech</code></p>
+<p><strong>Strategy:</strong> her 3 best reels used no hashtags and still reached 4x to 20x her usual, so reach comes from sends and watch time. Five tight topic tags tell Instagram what the reel is about, and the keywords "AI," "product photos" and "fashion" sit in the caption's first lines, where search reads them.</p>
+<h2>Posting day and time</h2>
+<p><strong>Tuesday, 12:00 PM ET.</strong> Her audience is US founders and fashion and e-commerce teams, mostly on New York time, and a weekday lunch slot reaches them at work. A news reel loses value fast, so it goes out within 48 hours of filming. In week 1 we replace this with her Insights "most active times" and test lunch vs. 8 PM.</p>
+<h2>Call to action</h2>
+<p><strong>"Follow so you don't miss it."</strong> The reel ends on an open loop (the one step teams skip), and the next issue answers it.<br><strong>Why not "comment X" here:</strong> on her page, "comment ACCELERATOR" drew 756 comments because people wanted the links right away. A story reel has no list to send, so the follow is the honest ask. The carousel then asks people to save and send.</p>
+<h2>Sources</h2>
+<table><thead><tr><th>Fact</th><th>Source</th></tr></thead><tbody><tr><td>Cooper's Nov 17 posts, the tape detail, "they're mad at the brand"</td><td>Complex, Nov 18, 2026 (Yahoo copy Nov 23)</td></tr><tr><td>Embroidery and zipper warped, hook enlarged</td><td>The FADER, Nov 19, 2026</td></tr><tr><td>"Virtual try-on," images removed</td><td>The New York Times, Nov 20, 2026 (via The Interline, Nov 27, and Oui Speak Fashion, Nov 24)</td></tr><tr><td>"We take full accountability"</td><td>Vogue, Nov 24, 2026 (via The Vanilla Issue, Nov 28)</td></tr><tr><td>60% of 2,273 US shoppers say knowing an image is AI would lower their confidence to buy</td><td>Baymard, via Retail Insider, Nov 19, 2026</td></tr></tbody></table>
+<p>The retailer has not confirmed using AI. No line in the reel or caption says it did.</p></div></details>
+</div>
+</section>
+
+<!-- 4 CAROUSEL -->
+<section class="part dark" id="carousel">
+<div class="wrap">
+  <div class="head">
+    <div><p class="num">Part 04</p><h2>Carousel: <em>"The AI Issue Nº 01"</em></h2></div>
+    <div class="ask"><b>The ask</b><p>Turn the same research into 6 to 10 slides in the style of her carousels, to show one idea reused in a second format.</p></div>
+  </div>
+  <div class="gallery" role="region" tabindex="0" aria-label="Carousel slides, scroll sideways"><figure><img src="assets/img/x5-01.jpg" alt="Slide 1 of 8. Cover: two men in the same jacket, a bold 4 with an arrow between them, and the words stolen vs changed? Details, fact-checked." loading="lazy" width="864" height="1080"><figcaption>01 / 08</figcaption></figure><figure><img src="assets/img/x5-02.jpg" alt="Slide 2 of 8. Not stolen. It&#x27;s his own jacket. His design shown next to the store&#x27;s photo." loading="lazy" width="864" height="1080"><figcaption>02 / 08</figcaption></figure><figure><img src="assets/img/x5-03.jpg" alt="Slide 3 of 8. The sun, twisted. Two close-ups of the sun embroidery. Check: zoom to 100% on every logo and stitch." loading="lazy" width="864" height="1080"><figcaption>03 / 08</figcaption></figure><figure><img src="assets/img/x5-04.jpg" alt="Slide 4 of 8. The zipper, bent. Two close-ups of the zipper. Check: trace every closure." loading="lazy" width="864" height="1080"><figcaption>04 / 08</figcaption></figure><figure><img src="assets/img/x5-05.jpg" alt="Slide 5 of 8. Two more, in the real case: a hook made oversized, and tape that vanished from a shirt." loading="lazy" width="864" height="1080"><figcaption>05 / 08</figcaption></figure><figure><img src="assets/img/x5-06.jpg" alt="Slide 6 of 8. The store&#x27;s answer: virtual try-on, it took the images down and took full accountability. It never said it used AI." loading="lazy" width="864" height="1080"><figcaption>06 / 08</figcaption></figure><figure><img src="assets/img/x5-07.jpg" alt="Slide 7 of 8. 60% of 2,273 US shoppers say knowing an image is AI lowers their confidence to buy. They&#x27;re mad at the brand." loading="lazy" width="864" height="1080"><figcaption>07 / 08</figcaption></figure><figure><img src="assets/img/x5-08.jpg" alt="Slide 8 of 8. AI is the right instinct. Shipping it unchecked isn&#x27;t. Save this: 4 checks before any product image goes live." loading="lazy" width="864" height="1080"><figcaption>08 / 08</figcaption></figure></div>
+  <p class="note">Scroll sideways to see all 8 slides. Images are illustrations made for this pitch, not the designer's real pieces.</p>
+  <div class="result" style="margin-top:36px">
+    <div>
+      <p class="label">How it works</p>
+      <ul class="points">
+        <li>The reel tells the story. <b>The carousel turns it into a checklist</b> people save and send to whoever approves product pages.</li>
+        <li>Four checks, one per detail: zoom to 100%, trace every closure, check size against the sample, check every view.</li>
+        <li>"Stolen" appears only as a question and a denial, because nothing was stolen.</li>
+      </ul>
+    </div>
+    <aside class="downloads" aria-label="Carousel downloads">
+      <p class="label">Download</p>
+      <a class="dl" href="downloads/Part4-Carousel-Slides.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>Carousel, 8 slides</span><small>PDF · 944 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a><a class="dl" href="downloads/Part4-Carousel-Slides-PNG.zip" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></svg></span><span class="t"><span>Slides for posting</span><small>ZIP · PNG 1080 x 1350 · 8.6 MB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a><a class="dl" href="downloads/Part4-Carousel-Notes.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>Slide notes, caption, sources</span><small>PDF · 10.8 MB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a>
+    </aside>
+  </div>
+  <div class="kit">
+    <div><b>First line</b><span>"Four details. One designer. Zero checks."</span></div>
+    <div><b>Post</b><span>Thursday, 12:00 PM ET, two days after the reel</span></div>
+    <div><b>Hashtags</b><span>#AIfashion #ecommerce #productphotography #fashiontech #merchandising</span></div>
+    <div><b>Call to action</b><span>"Save this for the next time you approve a product page, and send it to whoever does."</span></div>
+  </div>
+  <details><summary>Read the full part: slide by slide, caption, sources</summary><div class="full" tabindex="0" role="group" aria-label="Full carousel part"><h1 class="">4. Carousel: "The AI Issue Nº 01"</h1>
+<p><strong>Same research as the reel, in a second format.</strong> The reel tells the story. The carousel turns it into a checklist people save and send to the person who approves product pages.</p>
+<p><strong>Format:</strong> 8 slides, 1080 x 1350. Dark, editorial, every slide its own layout. File: <code>FINAL-carousel-almost-right.pdf</code>.</p>
+<p><strong>Pictures:</strong> AI-generated stand-ins (generic men, the designer's face turned away), not the designer's real pieces. The slides carry no AI tag. The caption says the images are illustrations, and Instagram's AI label goes on when posting. <strong>[Lumesa to confirm: switch on Instagram's AI label when posting.]</strong></p>
+
+<table><thead><tr><th>#</th><th>Slide</th></tr></thead><tbody><tr><td>1</td><td><strong>Cover:</strong> both men in one studio shot. A bold "4," its crossbar an arrow to the store's photo, and a ring on the store's twisted sun. "stolen VS changed?" / "details, fact-checked."</td></tr><tr><td>2</td><td><strong>"Not stolen. It's his own jacket."</strong> The story (Nov 17, Reese Cooper)</td></tr><tr><td>3</td><td><strong>"The sun, twisted."</strong> Two close-ups. Check: zoom to 100%.</td></tr><tr><td>4</td><td><strong>"The zipper, bent."</strong> Two close-ups. Check: trace every closure.</td></tr><tr><td>5</td><td><strong>"Two more, in the real case."</strong> The hook made oversized, the tape that vanished.</td></tr><tr><td>6</td><td><strong>"The store's answer."</strong> "Virtual try-on," took the images down, "full accountability." It never said it used AI. We don't name the store.</td></tr><tr><td>7</td><td><strong>"60%"</strong> of 2,273 US shoppers (Baymard via Retail Insider). "They're mad at the brand."</td></tr><tr><td>8</td><td><strong>"AI is the right instinct. Shipping it unchecked isn't."</strong> The 4 checks, Save this, Send this, Follow for Nº 02, sources.</td></tr></tbody></table>
+<p>"Stolen" appears only as a question (cover) and a denial (slide 2), because nothing was stolen.</p>
+<h2>Caption (Vita's voice)</h2>
+<blockquote><p>Four details. One designer. Zero checks.</p><p>On Nov 17, a designer put a retailer's product photos of his pieces next to the real ones. Warped embroidery. A zipper that didn't run right. A hook that grew. Tape that vanished.</p><p>Every one of those is a check that takes a minute before a photo goes live, and costs a lot more after.</p><p>I led merchandising for years. A crease is information. So is a zipper.</p><p>Save this for the next time you approve a product page, and send it to whoever does.</p><p>Images are illustrations, not the designer's real pieces.</p></blockquote>
+<h2>Hashtags</h2>
+<p><code>#AIfashion #ecommerce #productphotography #fashiontech #merchandising</code></p>
+<p><strong>Strategy:</strong> the same as the reel. Tags tell Instagram what the post is about, while saves and sends drive the reach. "#merchandising" reaches the people who approve product pages, who are Lumesa's buyers.</p>
+<h2>Posting day and time</h2>
+<p><strong>Thursday, 12:00 PM ET</strong>, two days after the reel (Tuesday). The reel brings the story, and the carousel brings the checklist to the people who watched it. In week 1 we replace this with her Insights "most active times."</p>
+<h2>Call to action</h2>
+<p><strong>"Save this for the next time you approve a product page, and send it to whoever does."</strong><br><strong>Why not "comment X":</strong> on her page, comment asks won when the need was urgent (ACCELERATOR, 756 comments) and failed when the answer was already in the post. This checklist is needed at the next shoot, not today, and all 4 checks are on the slides. So the natural actions are save and send, which also grow reach. Slide 8 adds "Follow for Nº 02," which ties the carousel and the reel into one series.</p>
+<h2>Sources</h2>
+<ul><li>The 4 details: The FADER (Nov 19, 2026) for the embroidery, zipper and hook; Complex (Nov 18, 2026) for the tape.</li><li>"Virtual try-on," images taken down, "full accountability": The New York Times via The Interline and Oui Speak Fashion; Vogue via The Vanilla Issue (Nov 28, 2026).</li><li>60% of 2,273 US shoppers: Baymard via Retail Insider (Nov 19, 2026).</li><li>"I led merchandising for years": her merchandising and creative operations work at Bloomingdale's and Jet.com/Walmart.</li></ul></div></details>
+</div>
+</section>
+
+<!-- BONUS -->
+<section class="part" id="bonus">
+<div class="wrap">
+  <div class="head">
+    <div><p class="num">Bonus</p><h2>A story reel: <em>"Four Nos"</em></h2></div>
+    <div class="ask"><b>Why</b><p>The brief said "surprise us." Her best posts teach. This one tells her own story, so people follow the person, not only the tips.</p></div>
+  </div>
+  <div class="result">
+    <div>
+      <p class="label">Three hooks · about 55 seconds</p>
+      <ol class="hooks">
+        <li class="rec">Four investors told me no. On a podcast. With the mics on.</li>
+        <li>Two years after four investors passed on me in public, we raised $6 million.</li>
+        <li>The investors who passed on me were right. About the questions.</li>
+      </ol>
+    </div>
+    <aside class="downloads" aria-label="Bonus downloads">
+      <p class="label">Download</p>
+      <a class="dl" href="downloads/Bonus-Four-Nos.pdf" download><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></span><span class="t"><span>Script, beat by beat</span><small>PDF · 95 KB</small></span><svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v13M6 12l6 6 6-6"/></svg></a>
+    </aside>
+  </div>
+  <details><summary>Read the full script, beat by beat</summary><div class="full" tabindex="0" role="group" aria-label="Full bonus script"><h1 class="">Bonus: a story reel for her own page, "Four Nos"</h1>
+<p>Her best posts teach. This one tells her own story, so people follow the person, not only the tips. About 55 seconds, one take plus a few cards.</p>
+<h2>3 hook options</h2>
+<ol><li><strong>(recommended)</strong> "Four investors told me no. On a podcast. With the mics on."</li><li>"Two years after four investors passed on me in public, we raised $6 million."</li><li>"The investors who passed on me were right. About the questions."</li></ol>
+<h2>Script, beat by beat</h2>
+<table><thead><tr><th>Beat</th><th>Spoken line</th><th>On-screen text and picture</th></tr></thead><tbody><tr><td><strong>Hook</strong> 0 to 3 s</td><td>Four investors told me no. On a podcast. With the mics on.</td><td>Label by 0.5 s: <strong>"4 NOs. ON THE RECORD."</strong> At 1.2 s, the podcast's episode card beside her (never on her face)</td></tr><tr><td><strong>Stakes</strong> 3 to 9 s</td><td>I'm Vita. I build AI that makes product photos for fashion brands. In May 2024, I pitched it to five investors, and anyone could listen.</td><td>Name card <strong>"VITA MALLELA · FOUNDER, LUMESA"</strong>. Date stamp <strong>"MAY 2024"</strong></td></tr><tr><td><strong>The question</strong> 9 to 12 s</td><td>So what do you do when the doubts are public?</td><td><strong>"WHEN THE DOUBTS ARE PUBLIC"</strong></td></tr><tr><td><strong>Scene</strong> 12 to 22 s</td><td>The doubts were simple. Shoppers will hate AI models. Anyone can copy you. The space is crowded. One investor said yes. Fifty thousand dollars.</td><td>Three cards, 2.5 s each: <strong>"BACKLASH" · "NO MOAT" · "CROWDED"</strong>, then <strong>"1 YES: $50K"</strong></td></tr><tr><td><strong>But</strong> 22 to 26 s</td><td>But four nos is loud. You start to wonder if they're right.</td><td>Hard cut to a tight shot. Room tone only</td></tr><tr><td><strong>Head fake</strong> 26 to 29 s</td><td>So I set out to prove them wrong. Right?</td><td><strong>"PROVE THEM WRONG?"</strong>, then a hard stop in picture and sound</td></tr><tr><td><strong>Turn</strong> 29 to 34 s</td><td>No. They were right. About the questions. So I built the answers.</td><td><strong>"WRONG ANSWER. RIGHT QUESTIONS."</strong> Punch-in</td></tr><tr><td><strong>Payoff</strong> 34 to 48 s</td><td>Backlash? A person signs off on every image. Copying? We train on 200-plus details of one brand. Taste is the moat. Crowded? AI is built for variety. Brands need the opposite. In February 2026, we announced a $6 million seed round.</td><td>Each answer pops in beside its doubt card. Held beat on <strong>"$6M SEED · FEB 2026"</strong></td></tr><tr><td><strong>Line to quote</strong> 48 to 51 s</td><td>A no is a question you haven't answered yet.</td><td>Word by word, white on black</td></tr><tr><td><strong>Follow</strong> 51 to 55 s</td><td>Four nos in 2024. Six million in 2026. Follow, and I'll tell you what really happened in between.</td><td>End card: <strong>"4 NOs → $6M"</strong>, then <strong>"PART 2: WHAT HAPPENED IN BETWEEN"</strong></td></tr></tbody></table>
+<p><strong>Why it ends on a follow, not "comment X":</strong> a story has no list to send. The gap between "no" and "$6M" is the question, and following is the way to get the answer.</p>
+<p><strong>[Vita to confirm: she will film part 2. Optional: one real detail she remembers from that day. We won't invent one.]</strong></p>
+<p><strong>Facts:</strong> The Pitch (May 2024): five investors, four passed, one invested $50,000. The $6M seed was announced in February 2026. A person signs off on every image, and Lumesa trains on 200-plus details of each brand. "AI is built for variety," "Taste is the moat" and "A crease is information" are her own lines from LinkedIn.</p></div></details>
+</div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Round 3 · Vita Mallela</b><br>Prepared by Abirich for Lumesa, December 9, 2026.</div>
+    <div style="max-width:46ch">Facts come from public sources named in each part. Anything we could not confirm is marked [Lumesa to confirm]. <a href="#top">Back to top</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var h=document.querySelector('header.top');
+  addEventListener('scroll',function(){h.classList.toggle('scrolled',scrollY>8)},{passive:true});
+  var links=[].slice.call(document.querySelectorAll('nav.links a'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+    document.querySelectorAll('section.part').forEach(function(s){io.observe(s)});
+  }
+  // play one reel at a time
+  var vids=[].slice.call(document.querySelectorAll('video'));
+  vids.forEach(function(v){v.addEventListener('play',function(){vids.forEach(function(o){if(o!==v)o.pause()})})});
+})();
+</script>
+</body>
+</html>
